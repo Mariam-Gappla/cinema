@@ -98,8 +98,8 @@ html, body {
 
 /* نقلل المسافة الإضافية اللي Bootstrap بيحطها */
 .navbar .navbar-nav {
-    margin-left: 0 !important;
-    padding-left: 0 !important;
+   
+    
 }
 
 .list {
@@ -173,7 +173,6 @@ html, body {
     }
 
 }
-
 
 
 /*hero */
@@ -509,9 +508,13 @@ html, body {
 @media (max-width: 1200px) {
   #hero {
     text-align: center;
-    padding: 80px 0;
   }
-
+  .download{
+    position: absolute;
+    top: 67%;
+    left: 46%;
+    z-index: 30;
+  }
   #hero h3.hero-small-heading {
     font-size: 1.3rem;
   }
