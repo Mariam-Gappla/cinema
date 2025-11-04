@@ -1,0 +1,816 @@
+:root {
+    /* عدِّل الألوان هنا لو عايز */
+    --top-peach: #ffdcc8;
+    --mid-pink: #f6c6d0;
+    --lavender: #dcc7e9;
+    --bottom-blue: #b9c9f2;
+    --noise-opacity: 0.06;
+    /* شدة التشويش/حبيبات الورق */
+}
+
+html, body {
+  overflow-x: hidden !important;
+  overflow-y: auto !important; /* يخلي الصفحة تقدر تتحرك طبيعي بس من غير scroll زيادة */
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/*headr */
+.hero-header nav.navbar {
+    background-color: transparent !important;
+
+
+}
+
+.hero-header {
+    background-image:
+        radial-gradient(circle at 8% 12%, rgba(255, 230, 215, 0.55) 0%, rgba(255, 230, 215, 0.0) 30%),
+        radial-gradient(circle at 85% 22%, rgba(210, 220, 255, 0.42) 0%, rgba(210, 220, 255, 0) 28%),
+        radial-gradient(circle at 70% 78%, rgba(230, 210, 250, 0.28) 0%, rgba(230, 210, 250, 0) 30%),
+        linear-gradient(135deg, var(--top-peach) 0%, var(--mid-pink) 38%, var(--lavender) 70%, var(--bottom-blue) 100%);
+
+}
+
+.header-img {
+    position: absolute;
+    top: 0;
+    width: 120px;
+    height: auto;
+    z-index: 1;
+    opacity: 0.9;
+     max-width: 100vw; /* 👈 تمنعها من تخطي عرض الصفحة */
+  overflow: visible;
+}
+
+/* الـ container في النص */
+.navbar .container {
+    position: relative;
+    z-index: 10;
+    /* فوق الصور */
+}
+
+.header-img {
+    position: absolute;
+    top: 0;
+    width: 450px;
+    /* 👈 تقدري تعدلي المقاس حسب التصميم */
+    height: 515.12px;
+    z-index: 20;
+}
+
+/* الصورة اللي على الشمال */
+.header-left {
+    transform: rotate(95deg);
+    top: -150px;
+    left: -200px;
+    opacity: 50%;
+}
+
+/* الصورة اللي على اليمين */
+.header-right {
+    right: -104px;
+    top: -250px;
+    opacity: 50%;
+    clip-path: inset(0 40px 0 0);
+    transform: rotate(190deg);
+}
+
+/* اللوجو */
+.logo {
+    height: 50px;
+    /* 👈 ممكن تغيريها حسب الحجم اللي يناسبك */
+}
+
+/* نخلي كل العناصر في سطر واحد ومتوسطة */
+.navbar .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* نقلل المسافة بين اللوجو والـ UL */
+.navbar .logo {
+    height: 50px;
+    width: auto;
+    margin-left: 160px;
+}
+
+/* نقلل المسافة الإضافية اللي Bootstrap بيحطها */
+.navbar .navbar-nav {
+    margin-left: 0 !important;
+    padding-left: 0 !important;
+}
+
+.list {
+    margin-right: 80px;
+}
+
+/* تنسيق اللينكات */
+.navbar .nav-link {
+    color: #000;
+    padding: 8px 14px;
+}
+
+@media (max-width: 992px) {
+    .header-left {
+        transform: rotate(95deg);
+        top: -150px;
+        left: -250px;
+        opacity: 50%;
+    }
+
+    .header-right {
+        right: -260px;
+        top: -250px;
+        opacity: 50%;
+        transform: rotate(190deg);
+    }
+
+    .list {
+        margin-right: 0px;
+    }
+
+    .navbar .logo {
+        height: 50px;
+        width: auto;
+        margin-left: 0px;
+    }
+    .navbar-collapse {
+        position: absolute;
+        top: 100%; /* تبدأ بعد الهيدر */
+        left: 0;
+        width: 100%;
+        background-color: rgba(255, 255, 255, 0.95);
+        box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+        z-index: 9999;
+        padding: 1rem 0;
+        border-radius: 0 0 12px 12px;
+    }
+
+    .navbar-collapse.show {
+        animation: dropdownFade 0.3s ease forwards;
+    }
+
+    @keyframes dropdownFade {
+        from {opacity: 0; transform: translateY(-10px);}
+        to {opacity: 1; transform: translateY(0);}
+    }
+
+    .navbar-nav .nav-link {
+        color: #000 !important;
+        font-size: 1.1rem;
+        font-weight: 500;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .navbar-toggler {
+        z-index: 10000;
+    }
+    .header-img {
+        display: none;
+    }
+
+}
+
+
+
+/*hero */
+#hero {
+    position: relative;
+    height: 30%;
+    width: 100%;
+}
+
+.content {
+    padding-top: 5%;
+}
+
+.language-dropDown {
+    margin-left: 100px;
+    margin-top: 5px;
+    margin-right: 60px;
+    background-color: #8379B81A;
+    padding-top: 6px;
+    border-radius: 50px;
+    width: 120px;
+}
+
+.dropdown-menu {
+    background-color: #8379B81A;
+}
+
+.custom-btn {
+    background-color: transparent;
+    color: #F05271;
+    border: 2px solid #F05271;
+    transition: all 0.3s ease;
+
+}
+
+.custom-btn:hover {
+    background-color: #F05271;
+    /* الخلفية تصبح لون الـ border */
+    color: #fff;
+    /* النص أبيض */
+    border-color: #dc3545;
+    /* نفس اللون للـ border */
+}
+
+.login {
+    margin-top: 5px;
+    margin-right: 10px;
+    color: #333333;
+    font-weight: 450px;
+    /* أو 500 لو الخط مش داعم 350 */
+    font-size: 20px;
+    font-style: normal;
+}
+.navbar-nav .nav-link {
+  font-size: 1.1rem; /* الحجم الأساسي */
+  font-weight: 500; /* يخلي الخط أنضف وأوضح */
+  color: #000; /* لو عايزة ترجعي اللون الأسود */
+}
+.hero-heading {
+    font-weight: bold;
+    font-size: 50px;
+}
+
+.hero-small-heading {
+    color: #8379B8;
+    font-weight: 350;
+    /* الوزن */
+    font-size: 18px;
+    /* الحجم */
+    font-style: normal;
+    /* عادي، مش italic */
+    line-height: 1.4;
+}
+
+.hero-heading span {
+    color: #F05271;
+}
+
+.cinema {
+    font-weight: 400;
+    font-size: 20px;
+    color: #00000080;
+}
+
+.get-start {
+    background-color: #F05271;
+    color: #fff;
+    width: 184px;
+    height: 56px;
+    border-radius: 51px;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.search-container {
+  max-width: 900px;
+  margin: auto;
+  border: 1px solid #eee;
+}
+
+.search-container input:focus {
+  outline: none;
+  box-shadow: none;
+}
+.search-bar{
+    width: 90%;
+}
+
+.btn-pink {
+  background-color: #f05271;
+  border: none;
+}
+
+.btn-pink:hover {
+  background-color: #e04868;
+}
+
+
+.details-container {
+    width: 40%;
+    gap: 5%;
+    justify-content: center;
+}
+
+.details {
+    background-color: azure;
+    height: 34px;
+    width: 130px;
+    padding-top: 5px;
+    border-radius: 41px;
+}
+
+#hero .row-one-three {
+    position: relative;
+    height: 289px;
+    background-color: #000;
+    margin-top: -215px;
+    width: 100vw;
+    /* عرض الشاشة */
+    left: 50%;
+    /* نخرجها من حدود الـ container */
+    transform: translateX(-50%);
+    /* نوسّطها */
+    z-index: 20;
+    margin-left: 0;
+    margin-right: 0;
+    gap: 5%;
+}
+.row-one-three::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 20;
+  height: 10px;
+  background-image: repeating-linear-gradient(
+    to right,
+    white 0,
+    white 6px,
+    transparent 6px,
+    transparent 14px
+  );
+}
+.row-one-three img{
+    width: 100%;
+    margin-top: 50px;
+}
+.camera {
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+}
+
+.download {
+    position: absolute;
+    top: 67%;
+    left: 50%;
+    z-index: 30;
+}
+
+.center-col {
+    position: relative;
+    height: 90px;
+}
+
+.hero {
+    height: 100vh;
+}
+
+
+.hero-image {
+    position: absolute;
+    left: 61%;
+    transform: translateX(-50%) scale(1.4) rotate(-15deg);
+    /* خليها أكبر ومتمركزة */
+    z-index: 2;
+    top: -350px;
+    opacity: 50%;
+}
+
+.row-two {
+    margin-top: 10%;
+}
+
+.left-col {
+    position: relative;
+    height: 243px;
+}
+
+.camera-left {
+    position: absolute;
+    top: -450px;
+    right: -8px;
+    transform: rotate(-9deg);
+    z-index: 1;
+}
+
+.right-col {
+    position: relative;
+}
+
+.camera-right {
+    top: -600px;
+    position: absolute;
+    left: 7px;
+    z-index: 1;
+}
+
+.left-film-image {
+    position: absolute;
+    width: 260px;
+    left: -70px;
+    top: -300px;
+    z-index: 1;
+}
+
+.right-film-image {
+    position: absolute;
+    width: 190px;
+    top: -169px;
+    right: -100px;
+    z-index: 1;
+    transform: scaleX(-1) rotate(5deg);
+}
+
+
+
+
+/* الصور الجانبية */
+.left-two,
+.right-two {
+  max-width: 100%;
+}
+
+@media (max-width: 992px) {
+  /* إخفاء الصور الخلفية */
+  .hero .row-two img,
+  .left-film-image,
+  .right-film-image {
+    display: none !important;
+  }
+
+  .hero-heading {
+    font-size: 2.2rem;
+  }
+
+  .hero h5 {
+    font-size: 1rem;
+    width: 90% !important;
+  }
+
+  .search-bar-container .row {
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 1.5rem;
+  }
+
+  .search-bar-container input {
+    width: 100% !important;
+  }
+
+  .btn-pink {
+    width: 100%;
+  }
+
+  .details-container {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .row-one-three img {
+    width: 60%;
+    margin-bottom: 1rem;
+  }
+}
+
+/* 🎯 إخفاء صور الخلفية في الشاشات الصغيرة والمتوسطة */
+@media (max-width: 1199px) {
+  /* صور الهيدر */
+  .header-img,
+  .header-left,
+  .header-right {
+    display: none !important;
+  }
+
+  /* صور الـ Hero الخلفية */
+  .camera-left,
+  .camera-right,
+  .hero-image,
+  .left-film-image,
+  .right-film-image {
+    display: none !important;
+  }
+
+  /* صور الـ About الخلفية */
+  .left,
+  .right,
+  .left-two,
+  .right-two {
+    display: none !important;
+  }
+
+  /* لو فيه صور position absolute */
+  .div-left,
+  .div-right {
+    display: none !important;
+  }
+}
+/* ========== 🎯 إصلاحات الـResponsive الخاصة بالـHero Section ========== */
+
+/* 🟣 تحسين النصوص والتباعد */
+@media (max-width: 1200px) {
+  #hero {
+    text-align: center;
+    padding: 80px 0;
+  }
+
+  #hero h3.hero-small-heading {
+    font-size: 1.3rem;
+  }
+
+  #hero h1.hero-heading {
+    font-size: 2.4rem;
+  }
+
+  #hero h5 {
+    font-size: 1rem;
+    width: 85% !important;
+    margin: 0 auto;
+  }
+
+  .hero .row-two img,
+  .camera-left,
+  .camera-right,
+  .left-film-image,
+  .right-film-image {
+    display: none !important;
+  }
+}
+
+/* 🟠 تصليح الـSearch Bar لما الشاشة تصغر */
+@media (max-width: 992px) {
+  .search-bar-container {
+    width: 100% !important;
+    padding: 0 15px;
+  }
+
+  .search-bar-container .row {
+    flex-direction: column !important;
+    width: 100% !important;
+    border-radius: 20px !important;
+    padding: 1.5rem 1rem !important;
+    text-align: center;
+  }
+
+  .search-bar-container .col-lg-3,
+  .search-bar-container .col-lg-6,
+  .search-bar-container .col-lg-2 {
+    width: 100% !important;
+    margin-bottom: 10px;
+  }
+
+  .search-bar-container .vr {
+    display: none !important;
+  }
+
+  .search-bar-container input {
+    width: 100% !important;
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .search-bar-container .btn {
+    width: 100%;
+  }
+
+  .search-bar-container .dropdown {
+    text-align: center;
+  }
+}
+
+/* 🟢 تحسين ترتيب الكلام والعناصر */
+@media (max-width: 768px) {
+  #hero .content {
+    padding-top: 10%;
+  }
+
+  #hero h1.hero-heading {
+    font-size: 1.8rem;
+  }
+
+  #hero h5 {
+    font-size: 0.9rem;
+    width: 90% !important;
+  }
+
+  .details-container {
+    width: 90% !important;
+    flex-direction: column !important;
+    gap: 12px !important;
+    margin-top: 2rem;
+  }
+
+  .details {
+    width: 160px;
+    height: auto;
+    padding: 8px 0;
+    margin: auto;
+  }
+
+  .download {
+    position: relative;
+    top: auto;
+    left: auto;
+    margin: 30px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+  }
+
+  .download div {
+    text-align: center;
+  }
+
+  .cinema {
+    font-size: 1rem;
+  }
+
+  #hero .get-start {
+    width: 80%;
+    max-width: 220px;
+    height: 50px;
+    font-size: 1rem;
+  }
+}
+
+/* 🔵 ضبط الصور السفلية (row-one-three) */
+@media (max-width: 768px) {
+  #hero .row-one-three {
+    flex-wrap: wrap;
+    justify-content: center;
+    height: auto !important;
+    background-color: #000;
+    padding: 2rem 0;
+  }
+
+  #hero .row-one-three img {
+    width: 60px !important;
+    margin: 10px;
+  }
+}
+
+/* 🟤 إخفاء كل الخلفيات الزخرفية على الشاشات الصغيرة جدًا */
+@media (max-width: 576px) {
+  .camera-left,
+  .camera-right,
+  .hero-image,
+  .left-film-image,
+  .right-film-image {
+    display: none !important;
+  }
+
+  .hero-heading {
+    font-size: 1.6rem;
+  }
+
+  .hero-small-heading {
+    font-size: 1rem;
+  }
+
+  .details-container {
+    gap: 8px;
+  }
+}
+
+
+
+
+/*after hero*/
+.logo2 {
+    width: 20%;
+    margin-top: 10%;
+}
+
+.left-two {
+    width: 90%;
+    transform: scaleX(-1);
+    margin-top: 300px;
+    z-index: 1;
+}
+
+.right-two {
+    width: 100%;
+    transform: scaleX(-1);
+    margin-top: 300px;
+    z-index: 1;
+}
+
+.container-two {
+    position: relative;
+}
+
+.about-container {
+    overflow-x: hidden;
+}
+
+.dev-left {
+    position: relative;
+    height: 50px;
+}
+
+.left {
+    width: 377px;
+    position: absolute;
+    top: -194px;
+    left: -451px;
+    transform: rotate(69deg);
+    filter: brightness(2) blur(10px);
+}
+
+.dev-right {
+    position: relative;
+    overflow: hidden;
+    height: 50px;
+}
+
+.right {
+    width: 300px;
+    left: 1401px;
+    top: -220px;
+    position: absolute;
+    filter: brightness(1.4) blur(10px);
+}
+
+/*footer*/
+#footer{
+  
+    position: relative;
+  background: linear-gradient(to right, #1a1a1a, #2a1a0f); /* مثال للخلفية بتاعتك */
+}
+#footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 10px;
+  background-image: repeating-linear-gradient(
+    to right,
+    white 0,
+    white 6px,
+    transparent 6px,
+    transparent 14px
+  );
+}
+.footer-image{
+width: 200px;
+}
+.footer-col-1{
+    color: #FFFFFF;
+}
+.slider-1{
+height: 10px;
+background-color: #38BEA5;
+}
+.slider-2{
+   height: 10px; 
+   background-color:#F8992C;
+}
+.slider-3{
+   height: 10px; 
+   background-color: #8379B8;
+}
+.heading-col-two{
+color: #F8992C;
+font-weight: bold;
+margin-top: 20px;
+}
+.heading-col-three{
+color: #44BDA4;
+font-weight: bold;
+}
+.heading-col-four{
+color: #8379B8;
+font-weight: bold;
+font-size: 20px;
+}
+.custom-input-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.custom-input-wrapper input {
+  height: 60px; /* ارتفاع أكبر */
+  padding-right: 100px; /* مساحة علشان الزرار */
+  padding-top: 10px;
+  border: 2px solid #0d6efd; /* Border واضح */
+  border-radius: 30px; /* شكل دائري ناعم */
+  width: 100%;
+}
+
+.custom-input-wrapper button {
+  position: absolute;
+  right: 5px;
+  top: 50%;
+  transform: translateY(-50%);
+  height: 45px;
+  border: none;
+  background-color: #F05271;
+  padding: 0 25px;
+  margin-right: 10px;
+  border-radius: 25px;
+}
+.heading-col-two,
+.heading-col-three,
+.heading-col-four {
+  margin-top: 40px; /* نزول مخصص */
+}
+

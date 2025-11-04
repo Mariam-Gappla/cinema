@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company Task</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="hero-header">
+        <!-- Header Section -->
+        <section id="header" class="text-white text-center">
+            <nav class="navbar navbar-expand-lg bg-white shadow-sm fixed-top position-relative">
+                <!-- الصور الزخرفية -->
+                <img src="images/leftHeader.png" class="header-img header-left" alt="Left Decoration">
+                <img src="images/leftHeader.png" class="header-img header-right" alt="Right Decoration">
+
+                <div class="container d-flex justify-content-between align-items-center">
+                    <!-- اللوجو -->
+                    <div>
+                        <img src="images/logo.png" class="logo" alt="Logo">
+                    </div>
+
+                    <!-- زرار التوجل -->
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <!-- القائمة -->
+                    <div class="collapse navbar-collapse" id="navbarNav">
+                        <ul class="navbar-nav ms-auto text-center">
+                            <li class="nav-item"><a class="nav-link" href="#">Search</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">How It Works</a></li>
+                            <li class="nav-item"><a class="nav-link" href="#">Pricing</a></li>
+                            <li class="nav-item dropdown language-dropDown">
+                                <a class="nav-link dropdown-toggle" href="#" id="languageDropdown" role="button"
+                                    data-bs-toggle="dropdown" aria-expanded="false">
+                                    English
+                                </a>
+                                <ul class="dropdown-menu" aria-labelledby="languageDropdown">
+                                    <li><a class="dropdown-item" href="#">English</a></li>
+                                    <li><a class="dropdown-item" href="#">Arabic</a></li>
+                                </ul>
+                            </li>
+                            <li class="login">login</li>
+                            <li class="nav-item"><a class="btn btn-outline-danger custom-btn ms-2" href="#">Join Now</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </section>
+
+
+        <!-- Hero Section -->
+        <section id="hero" class="text-center hero">
+            <div class="content">
+                <!-- الصف الأول -->
+                <div class="row mb-4">
+                    <div class="col-12 d-flex flex-column align-items-center justify-content-center ">
+                        <h3 class="hero-small-heading">EXPLORE TALENT</h3>
+                        <h1 class="hero-heading">Build your Dream <span>Film Team</span></h1>
+                        <h5 class="w-75">Your gateway to the world of cinema, where production meets creativity. Entaj
+                            connects
+                            creative
+                            talents with decision-makers in the film industry.
+                        </h5>
+
+
+                        <div class="container search-bar-container py-5">
+                            <div class="row bg-white shadow-sm rounded-pill align-items-center mx-auto py-3 px-4"
+                                style="width: 80%;">
+
+                                <!-- Category dropdown -->
+                                <div class="col-lg-3 col-md-4 col-12 mb-2 mb-md-0">
+                                    <div class="dropdown text-start">
+                                        <p class="m-0 fw-semibold text-primary small dropdown-toggle"
+                                            id="categoryDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+                                            style="cursor:pointer;">
+                                            Category
+                                        </p>
+                                        <p class="m-0 text-muted small" id="selected-category">Choose a category</p>
+                                        <ul class="dropdown-menu" aria-labelledby="categoryDropdown">
+                                            <li><a class="dropdown-item" href="#"
+                                                    onclick="selectCategory('Filmmaker')">Filmmaker</a></li>
+                                            <li><a class="dropdown-item" href="#"
+                                                    onclick="selectCategory('Editor')">Editor</a></li>
+                                            <li><a class="dropdown-item" href="#"
+                                                    onclick="selectCategory('Director')">Director</a></li>
+                                            <li><a class="dropdown-item" href="#"
+                                                    onclick="selectCategory('Producer')">Producer</a></li>
+                                        </ul>
+                                    </div>
+                                </div>
+
+                                <!-- Divider -->
+                                <div class="col-auto d-none d-md-block">
+                                    <div class="vr" style="height: 50px;"></div>
+                                </div>
+
+                                <!-- Service input -->
+                                <div class="col-lg-6 col-md-5 col-12 mb-2 mb-md-0 text-start">
+                                    <p class="m-0 fw-semibold text-primary small">Service</p>
+                                    <input type="text" class="form-control border-0 p-0 small"
+                                        placeholder="Enter keyword, niches, or service"
+                                        style="width:80%; display:inline-block;" />
+                                </div>
+
+                                <!-- Search button -->
+                                <div class="col-lg-2 col-md-3 col-12 text-md-end text-center mt-2 mt-md-0">
+                                    <button
+                                        class="btn btn-pink rounded-pill px-5 py-3 fw-semibold text-white w-100 w-md-auto">
+                                        Search
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+
+
+
+
+                        <div class="row mt-4 gap-6 details-container">
+                            <div class="details px-0">
+                                <img src="images/military_tech.png">
+                                Top Rating
+                            </div>
+                            <div class="details px-0">
+                                <img src="images/star_outline.png">
+                                Rising Stars
+                            </div>
+                            <div class="details px-0">
+                                <img src="images/trending_up.png">
+                                Trending
+                            </div>
+                        </div>
+                        <p class="mb-0 mt-4 cinema">In the world of cinema,</p>
+                        <p class="cinema">success begins with the team you build</p>
+                        <img src="images/Vector2.png">
+
+
+                        <button class="btn mt-5 get-start">GET STARTED</button>
+                        <div class="d-flex download">
+                            <div>
+                                <img src="images/Vector.png">
+                                <p>App</p>
+                            </div>
+                            <div>
+                                <img src="images/XMLID_197_.png">
+                                <p>Download</p>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+            <!-- الصف الثاني -->
+            <div class="row align-items-center row-two">
+                <div class="col-md-4 left-col">
+                    <img src="images/left camera.png" class="camera  img-fluid camera-left alt=" Left Camera">
+                </div>
+                <div class="col-md-4 center-col">
+                    <img src="images/film.png" class="left-film-image">
+                    <img src="images/leftHeader.png" class="hero-image img-fluid">
+                    <img src="images/film.png" class="right-film-image">
+                </div>
+                <div class="col-md-4 right-col">
+                    <img src="images/camera.png" class="camera camera-right img-fluid" alt="Camera">
+                </div>
+            </div>
+            <div class="row row-one-three justify-content-center align-items-center text-center">
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image1.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image2.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image3.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image4.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image5.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3">
+                    <img src="images/image6.png" class="img-fluid">
+                </div>
+                <div class="col-4 col-sm-3 col-md-2 col-lg-1 mb-3 d-none d-md-block">
+                    <img src="images/image7.png" class="img-fluid">
+                </div>
+
+            </div>
+
+
+        </section>
+    </div>
+    <!-- About Section -->
+    <section id="about" class="py-5">
+        <div class="container">
+            <div class="container-two position-relative">
+                <div class="div-left position-absolute">
+                    <img src="images/leftTwo.png" class="img-fluid left" alt="Left Decoration">
+                </div>
+                <div class="div-right position-absolute">
+                    <img src="images/rightTwo.png" class="img-fluid right" alt="Right Decoration">
+                </div>
+            </div>
+
+            <div class="row align-items-start text-center text-md-start">
+                <!-- الصورة الشمال -->
+                <div class="col-12 col-sm-2 d-none d-sm-block">
+                    <img src="images/1.png" class="img-fluid left-two" alt="Left Camera">
+                </div>
+
+                <!-- المحتوى -->
+                <div
+                    class="col-12 col-sm-8 d-flex flex-column justify-content-start align-items-center align-items-md-start">
+                    <img src="images/logo2.png" class="img-fluid logo2" alt="Logo">
+                    <h2>"Every Great Film Starts with the Right Team"</h2>
+                    <p>
+                        Cinema is more than lights, cameras, and scripts — it’s the people who bring it all to life.
+                        The visionaries who dream. The artists who perform. The crews who make magic happen behind the
+                        scenes.
+                    </p>
+                    <p>We are the place where these worlds meet.</p>
+                    <p>
+                        We are a smart platform that bridges the gap between creative talent
+                        [from actors and crew members to technical experts] and production companies
+                        looking for the best professionals to bring their projects to life.
+                    </p>
+                </div>
+
+                <!-- الصورة اليمين -->
+                <div class="col-12 col-sm-2 d-none d-sm-block">
+                    <img src="images/2.png" class="img-fluid right-two" alt="Right Camera">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="footer" class="py-5">
+        <div class="container">
+            <div class="row justify-content-center align-items-start text-md-start text-center">
+                <div class="col-lg-3 col-md-6 mb-4 py-5">
+                    <img src="images/logo3.png" class="footer-image">
+                    <p class="footer-col-1">
+                        Your gateway to the world of cinema, where production meets creativity.
+                        Entaj connects creative talents with decision-makers in the film industry.
+                    </p>
+                    <div class="row">
+                        <div class="slider-1 col-4"></div>
+                        <div class="slider-2 col-4"></div>
+                        <div class="slider-3 col-4"></div>
+                    </div>
+                    <div class="row">
+                        <div class="col-12 text-white small mt-3">@ Entaj.media Inc. | Privacy | Terms</div>
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4 mt-lg-5">
+                    <p class="heading-col-two">Discover</p>
+                    <p class="text-white">Find Artist</p>
+                    <p class="text-white">Top Artist</p>
+                    <p class="text-white">Search Artists</p>
+                    <p class="text-white">Find Clients</p>
+                </div>
+
+                <div class="col-lg-2 col-md-6 mb-4 mt-lg-5">
+                    <p class="heading-col-three">Support</p>
+                    <p class="text-white">Contact Us</p>
+                    <p class="text-white">How It Works</p>
+                    <p class="text-white">Asked Questions</p>
+                </div>
+
+                <div class="col-lg-3 col-md-6 mb-4 mt-lg-5">
+                    <p class="heading-col-four">Start your cinematic journey today</p>
+                    <p class="text-white">
+                        Whether you're looking for talent or your next opportunity, we are your place.
+                    </p>
+                    <div class="custom-input-wrapper mt-4">
+                        <input type="text" class="form-control" placeholder="Enter your email to receive all our news">
+                        <button>Send</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+
+</html>
